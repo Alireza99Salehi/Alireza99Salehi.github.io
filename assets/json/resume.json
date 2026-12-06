@@ -4,7 +4,7 @@
     "label": "Master student",
     "image": "",
     "email": "alireza99salehy@gmail.com",
-    "url": "https://alirezasalehy.github.io/",
+    "url": "https://alireza99salehi.github.io/AlirezaSalehi.github.io/",
     "summary": "Master's student in Artificial Intelligence at the University of Tehran, focusing on vision-language models, few-shot anomaly detection, and robust model adaptation.",
     "location": {
       "address": "University of Tehran",
@@ -21,8 +21,8 @@
       },
       {
         "network": "GitHub",
-        "username": "AlirezaSalehy",
-        "url": "https://github.com/AlirezaSalehy"
+        "username": "Alireza99Salehi",
+        "url": "https://github.com/Alireza99Salehi"
       }
     ]
   },
@@ -97,7 +97,7 @@
       "name": "Crane: Context-Guided Prompt Learning and Attention Refinement for Zero-Shot Anomaly Detection",
       "publisher": "Submitted to ICCV 2025",
       "releaseDate": "2025-03-01",
-      "url": "https://alirezasalehy.github.io/Crane",
+      "url": "https://github.com/Alireza99Salehi/Crane",
       "summary": "Proposes Crane, a CLIP-based architecture enhancing zero-shot anomaly detection through context-aware prompting and attention refinement."
     }
   ],
@@ -158,7 +158,7 @@
       "highlights": ["Prompt Learning", "Attention Weighting", "Local-Global Embedding Fusion"],
       "startDate": "2024-08-01",
       "endDate": "2024-10-01",
-      "url": "https://alirezasalehy.github.io/Crane"
+      "url": "https://github.com/Alireza99Salehi/Crane"
     },
     {
       "name": "WAVRecorder C++ Library",
@@ -166,7 +166,7 @@
       "highlights": ["Low-Level Programming", "Embedded Audio Processing"],
       "startDate": "2021-01-01",
       "endDate": "2021-06-01",
-      "url": "https://github.com/AlirezaSalehy/WAVRecorder"
+      "url": "https://github.com/Alireza99Salehi/WAVRecorder"
     }
   ]
 }
