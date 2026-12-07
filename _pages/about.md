@@ -27,3 +27,9 @@ latest_posts:
 Alireza Salehi is a PhD researcher in Computer Science at the University of Manchester, where his research focuses on AI safety and mathematical frameworks for the rigorous evaluation and verification of model behaviour, particularly controlling false-positive rates in sensitive classification tasks, such as forgery and fraud detection, using techniques like conformal prediction.
 
 He received his MSc in Artificial Intelligence from the University of Tehran, where he worked on vision-language models (VLMs), particularly CLIP-based approaches, and visual anomaly detection. During his studies, he also undertook a research internship at the Okinawa Institute of Science and Technology (OIST), contributing to two research publications: Crane (BMVC 2026) and TIPSomaly (ICASSP 2026).
+
+<style>
+  .social .contact-icons {
+    font-size: 2.5rem;
+  }
+</style>
