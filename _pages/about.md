@@ -8,10 +8,7 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>CAV Lab, ECE Department</p>
-    <p>University of Tehran</p>
-    <p>Tehran, North Kargar St.</p>
+  more_info:
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -27,6 +24,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Alireza Salehi is a Master's student in Artificial Intelligence at the University of Tehran, where he explores the frontier of vision-language models and anomaly detection. His journey into AI was sparked by a deep curiosity about systems that can generalize learned knowledge to unfamiliar domains—just as humans do. From detecting unseen diseases in medical diagnostics to identifying rare failures in industrial pipelines, this fascination has grown into a focused research interest in building models that are not only powerful but also robust and trustworthy.
+Alireza Salehi is a PhD researcher in Computer Science at the University of Manchester, where his research focuses on AI safety and mathematical frameworks for the rigorous evaluation and verification of model behaviour, particularly controlling false-positive rates in sensitive classification tasks, such as forgery and fraud detection, using techniques like conformal prediction.
 
-Alireza’s work lies at the intersection of foundation models and efficient adaptation. At the CAV Lab and during a research internship at the Okinawa Institute of Science and Technology (OIST), he has developed cutting-edge techniques including Crane, a prompt-learning-based anomaly detection framework that pushes the boundaries of zero-shot generalization.
+He received his MSc in Artificial Intelligence from the University of Tehran, where he worked on vision-language models (VLMs), particularly CLIP-based approaches, and visual anomaly detection. During his studies, he also undertook a research internship at the Okinawa Institute of Science and Technology (OIST), contributing to two research publications: Crane (BMVC 2026) and TIPSomaly (ICASSP 2026).
